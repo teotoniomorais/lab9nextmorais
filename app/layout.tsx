@@ -23,6 +23,7 @@ export default function RootLayout({
             <Link href="/">Intro</Link>
             <Link href="/sobre">Sobre</Link>
             <Link href="/caracteristicas">Características</Link>
+            <Link href="/tecnologias">Tecnologias</Link>
           </nav>
         </header>
 

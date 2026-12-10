@@ -1,0 +1,16 @@
+[
+  { "title": "HTML", "image": "html.svg", "description": "Linguagem de marcação que define a estrutura das páginas web.", "rating": 4 },
+  { "title": "CSS", "image": "css.svg", "description": "Linguagem usada para estilizar e dar aspeto às páginas.", "rating": 4 },
+  { "title": "Tailwind CSS", "image": "tailwind.svg", "description": "Framework de classes utilitárias para estilizar rapidamente.", "rating": 5 },
+  { "title": "JavaScript", "image": "javascript.svg", "description": "Linguagem que dá interatividade às páginas web.", "rating": 4 },
+  { "title": "TypeScript", "image": "typescript.svg", "description": "JavaScript com tipos, mais seguro e escalável.", "rating": 4 },
+  { "title": "JSON", "image": "json.svg", "description": "Formato leve para guardar e trocar dados.", "rating": 3 },
+  { "title": "API RESTful", "image": "api.svg", "description": "Forma de comunicação entre sistemas através de pedidos HTTP.", "rating": 3 },
+  { "title": "Swagger", "image": "swagger.svg", "description": "Ferramenta para documentar e testar APIs.", "rating": 3 },
+  { "title": "GitHub", "image": "github.svg", "description": "Plataforma para alojar código e controlar versões.", "rating": 5 },
+  { "title": "Codespaces", "image": "codespaces.svg", "description": "Ambiente de desenvolvimento na nuvem do GitHub.", "rating": 4 },
+  { "title": "GitHub Pages", "image": "githubpages.svg", "description": "Alojamento gratuito de sites estáticos no GitHub.", "rating": 3 },
+  { "title": "React.js", "image": "react.svg", "description": "Biblioteca para criar interfaces com componentes.", "rating": 5 },
+  { "title": "Next.js", "image": "nextjs.svg", "description": "Framework React com rotas, SSR e muito mais.", "rating": 5 },
+  { "title": "Vercel", "image": "vercel.svg", "description": "Plataforma para fazer deploy de apps Next.js.", "rating": 4 }
+]

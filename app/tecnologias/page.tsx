@@ -9,8 +9,14 @@ type Tecnologia = {
 }
 
 export default function Page() {
+
+  //
+  // C. Transformação/processamento de Dados
   const lista: Tecnologia[] = JSON.parse(JSON.stringify(tecnologias))
 
+
+  //
+  // G. Renderização
   return (
     <>
       <h2>Tecnologias Exploradas</h2>
